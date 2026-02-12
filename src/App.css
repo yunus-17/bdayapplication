@@ -1,0 +1,31 @@
+/* Essential utilities for the minimal Ammi Experience */
+
+.section-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.section-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+/* Ensure no horizontal scroll */
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Link focus styles */
+:focus {
+  outline: 1px solid var(--gold-accent);
+  outline-offset: 4px;
+}
+
+/* Selection color */
+::selection {
+  background: var(--gold-accent);
+  color: var(--bg-slate);
+}
